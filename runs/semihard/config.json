@@ -1,0 +1,7 @@
+{
+    "mode": "semihard",
+    "epochs": 5,
+    "margin": 0.2,
+    "embedding_size": 128,
+    "seed": 42
+}
