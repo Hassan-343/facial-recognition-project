@@ -1,0 +1,18 @@
+{
+  "verification_accuracy": 0.8566666666666667,
+  "auc": 0.9351768888888888,
+  "threshold": 1.04,
+  "identification": {
+    "nearest": {
+      "threshold": 0.48,
+      "known_correct": 0.11764705882352941,
+      "unknown_rejected": 0.9756345177664975
+    },
+    "centroid": {
+      "threshold": 0.6,
+      "known_correct": 0.2827324478178368,
+      "unknown_rejected": 0.8923857868020305
+    }
+  },
+  "chosen_method": "centroid"
+}
