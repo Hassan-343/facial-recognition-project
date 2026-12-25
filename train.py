@@ -23,7 +23,7 @@ from dataset import my_dataset
 
 MODE = ["easy", "semihard", "hard"]
 
-EPOCHS = 5
+EPOCHS = 50
 MARGIN = 0.2
 EMBEDDING_SIZE = 128
 SEED = 42
@@ -212,7 +212,7 @@ print("\nTotal Training Time:",
 
 # ---------------- SAVE RESULTS ----------------
 
-save_dir = os.path.join(data.project, "runs", mode)
+save_dir = os.path.join(data.project, "runs", mode + "_final")
 
 os.makedirs(save_dir, exist_ok=True)
 

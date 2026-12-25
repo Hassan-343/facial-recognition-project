@@ -65,3 +65,26 @@ def loss(A, P, N, margin=0.2):
     )
 
     return triplet_loss.mean()
+
+
+if __name__ == "__main__":
+
+    # 1. Build model and test random input
+    model = architecture(embedding_size=128)
+
+    x = torch.randn(32, 3, 125, 94)
+
+    output = model(x)
+
+    # 2. Print output shape and embedding norms
+    print("Output shape:", output.shape)
+    print("First 5 embedding norms:", output.norm(dim=1)[:5])
+
+    # 3. Test triplet loss with random normalized embeddings
+    A = F.normalize(torch.randn(32, 128), dim=1)
+    P = F.normalize(torch.randn(32, 128), dim=1)
+    N = F.normalize(torch.randn(32, 128), dim=1)
+
+    loss_value = loss(A, P, N, margin=0.2)
+
+    print("Triplet Loss:", loss_value.item())
